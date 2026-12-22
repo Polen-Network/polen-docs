@@ -1,0 +1,37 @@
+---
+title: Welcome
+description: Polen documentation
+---
+
+Welcome to the Polen documentation. This site is built with [Fumadocs](https://fumadocs.dev) and published as a static site on GitHub Pages.
+
+## Adding content
+
+Add documentation pages as `.mdx` files in the `content/docs` folder. The page title and description are defined in the frontmatter at the top of the file:
+
+```mdx title="content/docs/example.mdx"
+---
+title: Example Page
+description: A short description
+---
+
+## Heading
+
+Content goes here.
+```
+
+## Development
+
+To start the development server:
+
+```bash
+npm run dev
+```
+
+To build the site as a static export:
+
+```bash
+npm run build
+```
+
+The output is generated in the `out/` folder.
